@@ -1,0 +1,9 @@
+{"id": 0, "image": "images\\bus_01.jpg", "conversations": [{"from": "human", "value": "<image>\nWhat is in this image?"}, {"from": "gpt", "value": "A yellow school bus driving down a rainy street."}]}
+{"id": 1, "image": "images\\car_03.webp", "conversations": [{"from": "human", "value": "<image>\nWhat is in this image?"}, {"from": "gpt", "value": "A sleek silver sports car speeding on a highway."}]}
+{"id": 2, "image": "images\\cat.jpg", "conversations": [{"from": "human", "value": "<image>\nWhat is in this image?"}, {"from": "gpt", "value": "Kitten with blue eyes"}]}
+{"id": 3, "image": "images\\dog.jpg", "conversations": [{"from": "human", "value": "<image>\nWhat is in this image?"}, {"from": "gpt", "value": "Two Brown puppies"}]}
+{"id": 4, "image": "images\\rickshaw_04.jpg", "conversations": [{"from": "human", "value": "<image>\nWhat is in this image?"}, {"from": "gpt", "value": "A colorful auto-rickshaw navigating through city traffic."}]}
+{"id": 5, "image": "images\\truck_02.png", "conversations": [{"from": "human", "value": "<image>\nWhat is in this image?"}, {"from": "gpt", "value": "A large red cargo truck parked at a loading dock."}]}
+{"id": 6, "image": "images\\f07adbcc-8797-472f-ae44-70ab56ccd73a.jpg", "conversations": [{"from": "human", "value": "<image>\nWhat is in this image?"}, {"from": "gpt", "value": "just a cat"}]}
+{"id": 7, "image": "images\\662657de-c84d-4b0e-9223-366ef65475e3.jpg", "conversations": [{"from": "human", "value": "<image>\nWhat is in this image?"}, {"from": "gpt", "value": "a kitten"}]}
+{"id": 8, "image": "images\\59fe336a-1d34-4b5c-a77c-ca6cd42fe98e.jpg", "conversations": [{"from": "human", "value": "<image>\nWhat is in this image?"}, {"from": "gpt", "value": "a brown dog"}]}
